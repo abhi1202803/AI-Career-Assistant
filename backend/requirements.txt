@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+motor
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+sentence-transformers
+openai
+pypdf
+python-docx
+python-dotenv
+pymongo
+email-validator
+google-generativeai
